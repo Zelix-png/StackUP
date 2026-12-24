@@ -44,7 +44,7 @@ Tap the thumbnail to browse recent photos. Swipe between shots, pinch or double-
 - Use **Noise** and **Detail** to refine texture. **Depth** softens layers away from the center focus plane of your latest focus stack.
 - **Save copy** keeps your original and exports a separate PNG. **2× AI** estimates extra detail for images up to 12.5 MP. It runs on your phone, along with subject suggestions.
 
-> **Preview status** · Desktop processing tests passed. Camera performance and native processing still need real-device testing. [6.0 Preview](https://github.com/Zelix-png/StackUP/releases/tag/v6.0-preview) · [5.1 installer](https://github.com/Zelix-png/StackUP/raw/refs/heads/main/archive/StackUP-5.1.apk) · [Checksums](SHA256SUMS)
+> **Preview status** · Desktop processing tests passed. Camera performance and native processing still need real-device testing. [6.0 Preview](https://github.com/Zelix-png/StackUP/releases/tag/v6.0-preview) · [Checksums](SHA256SUMS)
 
 ## Your first stack
 
