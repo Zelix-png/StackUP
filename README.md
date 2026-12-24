@@ -5,18 +5,26 @@
 
 **Look closer. Keep more in focus.**
 
-[![Download StackUP 6.0 Preview APK](https://img.shields.io/badge/Download_APK-6.0_preview-FFCB55?style=for-the-badge&labelColor=171719)](https://github.com/Zelix-png/StackUP/releases/download/v6.0-preview/StackUP-6.0.apk)
+[![Download StackUP 7.0 Preview APK](https://img.shields.io/badge/Download_APK-7.0_preview-FFCB55?style=for-the-badge&labelColor=171719)](https://github.com/Zelix-png/StackUP/releases/download/v7.0-preview/StackUP-7.0.apk)
 
-Android 10+ &nbsp; · &nbsp; 66.2 MB &nbsp; · &nbsp; Offline processing
+Android 10+ &nbsp; · &nbsp; 66.3 MB &nbsp; · &nbsp; Offline processing
 
-[First shot](#your-first-stack) &nbsp; / &nbsp; [Camera modes](#choose-your-shot) &nbsp; / &nbsp; [Release notes](https://github.com/Zelix-png/StackUP/releases/tag/v6.0-preview) &nbsp; / &nbsp; [Report an issue](https://github.com/Zelix-png/StackUP/issues/new)
+[First shot](#your-first-stack) &nbsp; / &nbsp; [Camera modes](#choose-your-shot) &nbsp; / &nbsp; [Release notes](https://github.com/Zelix-png/StackUP/releases/tag/v7.0-preview) &nbsp; / &nbsp; [Report an issue](https://github.com/Zelix-png/StackUP/issues/new)
 </div>
 
 ---
 
 Get close enough to a flower and you can focus on the tip of a petal or the pollen behind it. **StackUP lets you capture both.** It shifts focus through the scene, aligns the frames and combines sharp areas into a single photo saved to your gallery.
 
-## New in 6.0 Preview
+## New in 7.0 Preview
+
+**Video** opens with automatic controls. Choose your resolution and frame rate before recording. Tap **Muted** and allow microphone access if you want sound. Clips save as MP4 files in **DCIM/Camera**.
+
+**Video → Pro** gives you control over shutter angle, ISO, white balance, focus, stabilization, codec and bitrate. Use zebras to spot bright areas and focus peaking to check sharp edges. Available combinations depend on your lens and encoder. If recording falls back to a compatible format, check resolution and sound.
+
+**Photo → Quick settings → Focus** brings close-up and infinity into one place. Autofocus can reuse recent confirmations. Tap **MP** to compare native sizes across lenses, including 50 or 108 MP where Android exposes them.
+
+### Stack options
 
 In **Stack → Quick tools**, choose what changes between shots.
 
@@ -28,13 +36,15 @@ In **Stack → Quick tools**, choose what changes between shots.
 
 ### Studio
 
-Tap the thumbnail to edit your latest photo. Hold the thumbnail to open Gallery instead.
+Tap the thumbnail to browse recent photos. Swipe between shots, pinch or double-tap to zoom, then choose **Share**, **Info** or **Edit**. Hold the thumbnail to open your phone’s gallery.
+
+- Try six camera-inspired looks in **Quick settings → Color** or **Edit**. These are independent interpretations of Canon, Nikon, Fuji, Leica, Sony and Kodak colors for photos and stacks.
 
 - Try **Amber**, **Coast**, **Silver** or **Matte**. Adjust light, contrast, color and warmth, then hold the image to compare.
 - Use **Noise** and **Detail** to refine texture. **Depth** softens layers away from the center focus plane of your latest focus stack.
 - **Save copy** keeps your original and exports a separate PNG. **2× AI** estimates extra detail for images up to 12.5 MP. It runs on your phone, along with subject suggestions.
 
-> **Preview status** · Desktop processing tests passed. Camera performance and native processing still need real-device testing. [Previous 5.1 installer](https://github.com/Zelix-png/StackUP/raw/refs/heads/main/archive/StackUP-5.1.apk) · [Checksums](SHA256SUMS)
+> **Preview status** · Desktop processing tests passed. Camera performance and native processing still need real-device testing. [6.0 Preview](https://github.com/Zelix-png/StackUP/releases/tag/v6.0-preview) · [5.1 installer](https://github.com/Zelix-png/StackUP/raw/refs/heads/main/archive/StackUP-5.1.apk) · [Checksums](SHA256SUMS)
 
 ## Your first stack
 
@@ -50,9 +60,8 @@ Tap the thumbnail to edit your latest photo. Hold the thumbnail to open Gallery 
 | Mode | When to use it |
 | --- | --- |
 | **Photo** | Everyday shots with tap focus and quick exposure adjustments. |
-| **Macro** | A single close-up when your subject might move. |
 | **Stack** | 10–60 focus positions with automatic or manual limits. Requires a lens with manual focus. |
-| **Landscape** | Distant subjects. Start at infinity on supported lenses and tap to refocus. |
+| **Video** | Record in Auto or tap Pro for manual controls and monitoring tools. |
 | **Pro** | Adjust ISO, shutter speed and white balance. Save RAW + JPEG where available. |
 
 ## Camera controls
@@ -73,9 +82,9 @@ A 24-frame stack at 50 MP can use about 1.8 GB of temporary space before final e
 <details>
 <summary><strong>Install or update on Android</strong></summary>
 
-[Download the signed APK](https://github.com/Zelix-png/StackUP/releases/download/v6.0-preview/StackUP-6.0.apk) on your phone, open the file and choose **Install** or **Update**. Grant camera access when you first open StackUP. Photos go to **DCIM/Camera**.
+[Download the signed APK](https://github.com/Zelix-png/StackUP/releases/download/v7.0-preview/StackUP-7.0.apk) on your phone, open the file and choose **Install** or **Update**. Grant camera access when you first open StackUP. Photos go to **DCIM/Camera**.
 
-This preview build uses the same development signing certificate as 5.1. The [SHA-256 checksum](SHA256SUMS) lets you check the downloaded file. This repository distributes the Android app and documentation only.
+This preview build uses the same development signing certificate as 6.0. The [SHA-256 checksum](SHA256SUMS) lets you check the downloaded file. This repository distributes the Android app and documentation only.
 
 </details>
 
